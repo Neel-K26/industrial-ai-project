@@ -3,7 +3,7 @@
 
 > **Institution:** Pimpri Chinchwad University (PCU), School of Engineering Technology, CSE (AI & ML)  
 > **Research Supervisor:** Dr. Rahul Sonkamble  
-> **Team:** Neel Khairnar (Lead), Ronak Patil, Yash Bias, Shivam Parashar  
+> **Team:** Neel Khairnar (Lead), Ronak Patil, Yash Bais, Shivam Parashar  
 > **Target Venues:** IEEE Transactions on Industrial Informatics · IEEE PHM 2026 · IEEE CASE 2026
 
 ---
